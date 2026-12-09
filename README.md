@@ -1,6 +1,6 @@
 # 轻截 Qingjie
 
-Windows / macOS 桌面截图工具。以 PixPin 的常用截图流程为参考，独立实现，不包含录屏、GIF 录制或云端 AI 功能。
+Windows / macOS 桌面截图工具。
 
 ## 功能
 
